@@ -5,9 +5,18 @@
     <description>Últimas notícias da KRAFTON e inZOI — feed gerado automaticamente a partir da API oficial. Inclui patch notes, anúncios, novos itens e mais.</description>
     <link>https://playinzoi.com/pt-br/news</link>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:16:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:05:00 GMT</lastBuildDate>
     <generator>KRAFTON RSS Generator (Node.js) — github.com</generator>
     <atom:link href="https://carolslima.github.io/krafton-inzoi-rss/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Aviso - Manutenção do Canvas</title>
+      <description>[Anúncio] Aviso - Manutenção do Canvas — 43 visualizações<br/><img src="https://wstatic-prod-boc.krafton.com/common/content/news/20261201/BhKW3m5Z.png" alt="Aviso - Manutenção do Canvas" style="max-width:100%;"/></description>
+      <link>https://playinzoi.com/pt-br/news/11454</link>
+      <guid isPermaLink="true">https://playinzoi.com/pt-br/news/11454</guid>
+      <pubDate>Tue, 01 Dec 2026 08:02:46 GMT</pubDate>
+      <category>Anúncio</category>
+      <enclosure url="https://wstatic-prod-boc.krafton.com/common/content/news/20261201/BhKW3m5Z.png" type="image/jpeg"/>
+    </item>
     <item>
       <title>Novo DLC &quot;inZOI: Sob os Holofotes&quot;, lançamento em 2 de dezembro!</title>
       <description>[Anúncio] Novo DLC &quot;inZOI: Sob os Holofotes&quot;, lançamento em 2 de dezembro! — 68 visualizações<br/><img src="https://wstatic-prod-boc.krafton.com/common/content/news/20261125/K4yu6Z0X.png" alt="Novo DLC &quot;inZOI: Sob os Holofotes&quot;, lançamento em 2 de dezembro!" style="max-width:100%;"/></description>
