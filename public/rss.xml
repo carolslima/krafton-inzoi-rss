@@ -5,9 +5,18 @@
     <description>Últimas notícias da KRAFTON e inZOI — feed gerado automaticamente a partir da API oficial. Inclui patch notes, anúncios, novos itens e mais.</description>
     <link>https://playinzoi.com/pt-br/news</link>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:56:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:37:33 GMT</lastBuildDate>
     <generator>KRAFTON RSS Generator (Node.js) — github.com</generator>
     <atom:link href="https://carolslima.github.io/krafton-inzoi-rss/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[v0.12.3] Informações sobre o patch de hotfix </title>
+      <description>[Patch Note] [v0.12.3] Informações sobre o patch de hotfix  — 360 visualizações<br/><img src="https://wstatic-prod-boc.krafton.com/common/content/news/20261216/0s7RQh35.png" alt="[v0.12.3] Informações sobre o patch de hotfix " style="max-width:100%;"/></description>
+      <link>https://playinzoi.com/pt-br/news/11509</link>
+      <guid isPermaLink="true">https://playinzoi.com/pt-br/news/11509</guid>
+      <pubDate>Thu, 17 Dec 2026 02:04:42 GMT</pubDate>
+      <category>Patch Note</category>
+      <enclosure url="https://wstatic-prod-boc.krafton.com/common/content/news/20261216/0s7RQh35.png" type="image/jpeg"/>
+    </item>
     <item>
       <title>Aviso - Manutenção do Canvas</title>
       <description>[Anúncio] Aviso - Manutenção do Canvas — 30 visualizações<br/><img src="https://wstatic-prod-boc.krafton.com/common/content/news/20261216/IrTsvz9w.png" alt="Aviso - Manutenção do Canvas" style="max-width:100%;"/></description>
