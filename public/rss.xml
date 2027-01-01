@@ -5,9 +5,18 @@
     <description>Últimas notícias da KRAFTON e inZOI — feed gerado automaticamente a partir da API oficial. Inclui patch notes, anúncios, novos itens e mais.</description>
     <link>https://playinzoi.com/pt-br/news</link>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:36:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:03:53 GMT</lastBuildDate>
     <generator>KRAFTON RSS Generator (Node.js) — github.com</generator>
     <atom:link href="https://carolslima.github.io/krafton-inzoi-rss/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apoie seus modders favoritos com os Mods Premium</title>
+      <description>[kjuns_letter] Apoie seus modders favoritos com os Mods Premium — 77 visualizações<br/><img src="https://wstatic-prod-boc.krafton.com/common/content/news/20261231/o38QzkM4.png" alt="Apoie seus modders favoritos com os Mods Premium" style="max-width:100%;"/></description>
+      <link>https://playinzoi.com/pt-br/news/11556</link>
+      <guid isPermaLink="true">https://playinzoi.com/pt-br/news/11556</guid>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 GMT</pubDate>
+      <category>kjuns_letter</category>
+      <enclosure url="https://wstatic-prod-boc.krafton.com/common/content/news/20261231/o38QzkM4.png" type="image/jpeg"/>
+    </item>
     <item>
       <title>[v0.12.3] Informações sobre o patch de hotfix </title>
       <description>[Patch Note] [v0.12.3] Informações sobre o patch de hotfix  — 360 visualizações<br/><img src="https://wstatic-prod-boc.krafton.com/common/content/news/20261216/0s7RQh35.png" alt="[v0.12.3] Informações sobre o patch de hotfix " style="max-width:100%;"/></description>
